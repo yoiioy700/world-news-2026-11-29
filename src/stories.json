@@ -1,6 +1,6 @@
 {
   "date_label": "SUNDAY, 29 NOVEMBER 2026",
-  "stories": [
+  "features": [
     {
       "id": 1,
       "slot": "hero",
@@ -10,7 +10,7 @@
       "lat": 40.4,
       "lon": -3.7,
       "headline": "Spain Right-Wing Bloc Wins Majority",
-      "subline": "PP and Vox win 184 seats; Sánchez concedes",
+      "subline": "PP and Vox win 184 seats (186 allied); Sánchez concedes",
       "sources": [
         "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
         "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
@@ -89,6 +89,134 @@
       "sources": [
         "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24",
         "https://www.channelnewsasia.com/asia/myanmar-bus-crash-student-school-staff-ravine-killed-6592191"
+      ]
+    }
+  ],
+  "dispatches": [
+    {
+      "id": 7,
+      "region": "EASTERN EUROPE",
+      "field": "CONFLICT",
+      "color": "#B83A2D",
+      "lat": 50.4,
+      "lon": 30.5,
+      "headline": "Zelenskyy Offers Front-Line Ceasefire",
+      "fact": "Kyiv signals halt; cross-border strikes kill six",
+      "sources": [
+        "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+        "https://www.newsweek.com/zelensky-says-he-is-making-a-very-big-compromise-to-putin-12776538"
+      ]
+    },
+    {
+      "id": 8,
+      "region": "EAST ASIA",
+      "field": "GEOPOLITICS",
+      "color": "#274C77",
+      "lat": 25.0,
+      "lon": 121.5,
+      "headline": "China Insists on Taiwan Reunification",
+      "fact": "Beijing warns after local polls; Taipei urges dialogue",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+        "https://focustaiwan.tw/politics/202611290008"
+      ]
+    },
+    {
+      "id": 9,
+      "region": "MIDDLE EAST",
+      "field": "MARITIME",
+      "color": "#1F6E78",
+      "lat": 26.6,
+      "lon": 56.3,
+      "headline": "U.S. Destroys Iranian Sea Drone",
+      "fact": "CENTCOM hits mine-laying craft in Strait of Hormuz",
+      "sources": [
+        "https://www.jpost.com/middle-east/iran-news/article-916548",
+        "https://gulfnews.com/world/mena/us-strikes-iranian-sea-drone-in-strait-of-hormuz-over-alleged-mine-laying-attempt-1.500765588"
+      ]
+    },
+    {
+      "id": 10,
+      "region": "SOUTH ASIA",
+      "field": "UNREST",
+      "color": "#B83A2D",
+      "lat": 23.8,
+      "lon": 90.4,
+      "headline": "Bangladesh Lockdown Clashes Kill Two",
+      "fact": "Unrest erupts during banned Awami League shutdown",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan",
+        "https://www.thehindu.com/news/international/former-bangladesh-minister-arrested-amid-fresh-unrest-during-awami-league-lockdown/article71758736.ece"
+      ]
+    },
+    {
+      "id": 11,
+      "region": "NORTH PACIFIC",
+      "field": "GEOLOGY",
+      "color": "#3A6B4C",
+      "lat": 51.8,
+      "lon": 177.1,
+      "headline": "M7.4 Quake Shakes Alaska Aleutians",
+      "fact": "Tsunami alert issued and canceled; no damage",
+      "sources": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/region-info",
+        "https://mauinow.com/2026/11/29/7-5-magnitude-earthquake-strikes-rat-islands-tsunami-threat-to-hawai%CA%BBi-under-evaluation/"
+      ]
+    },
+    {
+      "id": 12,
+      "region": "EUROPE",
+      "field": "DEFENSE",
+      "color": "#6E355B",
+      "lat": 46.9,
+      "lon": 7.4,
+      "headline": "Swiss Vote Eases Arms Exports",
+      "fact": "54.3% approve exports to 36 partner nations",
+      "sources": [
+        "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+        "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+      ]
+    },
+    {
+      "id": 13,
+      "region": "OCEANIA",
+      "field": "SOCIETY",
+      "color": "#B87A1E",
+      "lat": -33.9,
+      "lon": 151.2,
+      "headline": "Bondi Hero Wins Cross of Valour",
+      "fact": "Sixth recipient honored for disarming beach gunman",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award",
+        "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+      ]
+    },
+    {
+      "id": 14,
+      "region": "CARIBBEAN",
+      "field": "SECURITY",
+      "color": "#B83A2D",
+      "lat": 18.5,
+      "lon": -72.3,
+      "headline": "Bukele Issues Haiti Gang Ultimatum",
+      "fact": "Demands gangs surrender and free four Salvadorans",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
+        "https://themunicheye.com/breaking-news/bukele-warns-haitian-gang-members-to-surrender-or-face-consequences-1131"
+      ]
+    },
+    {
+      "id": 15,
+      "region": "GLOBAL",
+      "field": "INSTITUTIONS",
+      "color": "#274C77",
+      "lat": 52.1,
+      "lon": 4.3,
+      "headline": "ICC Vetting Missed Judge Complaints",
+      "fact": "AP finds vetting gaps on judge nominees",
+      "sources": [
+        "https://www.lanacion.com.ar/usa/the-icc-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds-nid29112026/",
+        "https://www.pbs.org/newshour/world/the-international-criminal-court-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds"
       ]
     }
   ]
